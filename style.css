@@ -281,6 +281,15 @@ section {
   font-size: 2.5rem;
 }
 
+/* GAMBAR COVER LAGU */
+.album-art img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 14px;
+}
+
 .song-card h3 {
   text-align: center;
   font-size: 1rem;
