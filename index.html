@@ -181,48 +181,84 @@
       </div>
     </section>
 
-    <!-- 4. PLAYLIST LAGU -->
-    <section id="playlist">
-      <div class="container">
-        <div class="section-heading">
-          <h2>Playlist Lagu Saya</h2>
-          <p>Lagu-lagu pilihan yang sedang saya sukai.</p>
-        </div>
-        <div class="slider-wrap">
-          <div class="horizontal-grid" id="playlistTrack">
-            <!-- Simpan file audio di folder audio, lalu sesuaikan src di bawah. -->
-            <article class="song-card">
-              <div class="album-art"><span>♫</span></div>
-              <h3>Judul Lagu Pertama</h3><p class="owner">Nama Pemilik Lagu</p>
-              <div class="audio-controls"><button class="play-btn" type="button" aria-label="Putar atau jeda lagu">▶</button><span class="audio-note">Putar / jeda</span></div>
-              <audio preload="none" src="audio/lagu-1.mp3"></audio>
-            </article>
-            <article class="song-card">
-              <div class="album-art"><span>♫</span></div>
-              <h3>Judul Lagu Kedua</h3><p class="owner">Nama Pemilik Lagu</p>
-              <div class="audio-controls"><button class="play-btn" type="button" aria-label="Putar atau jeda lagu">▶</button><span class="audio-note">Putar / jeda</span></div>
-              <audio preload="none" src="audio/lagu-2.mp3"></audio>
-            </article>
-            <article class="song-card">
-              <div class="album-art"><span>♫</span></div>
-              <h3>Judul Lagu Ketiga</h3><p class="owner">Nama Pemilik Lagu</p>
-              <div class="audio-controls"><button class="play-btn" type="button" aria-label="Putar atau jeda lagu">▶</button><span class="audio-note">Putar / jeda</span></div>
-              <audio preload="none" src="audio/lagu-3.mp3"></audio>
-            </article>
-            <article class="song-card">
-              <div class="album-art"><span>♫</span></div>
-              <h3>Judul Lagu Keempat</h3><p class="owner">Nama Pemilik Lagu</p>
-              <div class="audio-controls"><button class="play-btn" type="button" aria-label="Putar atau jeda lagu">▶</button><span class="audio-note">Putar / jeda</span></div>
-              <audio preload="none" src="audio/lagu-4.mp3"></audio>
-            </article>
+    
+<!-- 4. PLAYLIST LAGU -->
+<section id="playlist">
+  <div class="container">
+    <div class="section-heading">
+      <h2>Playlist Lagu Saya</h2>
+      <p>Lagu-lagu pilihan yang sedang saya sukai.</p>
+    </div>
+
+    <div class="slider-wrap">
+      <div class="horizontal-grid" id="playlistTrack">
+
+        <!-- LAGU 1 -->
+        <article class="song-card">
+          <div class="album-art">
+            <img src="images/cover-lagu-1.jpg" alt="Cover Lagu 1">
           </div>
-          <div class="slider-controls">
-            <button class="round-btn" type="button" aria-label="Geser playlist ke kiri" data-scroll="playlistTrack" data-direction="-1">←</button>
-            <button class="round-btn" type="button" aria-label="Geser playlist ke kanan" data-scroll="playlistTrack" data-direction="1">→</button>
+          <h3>Judul Lagu Pertama</h3>
+          <p class="owner">Nama Pemilik Lagu</p>
+          <div class="audio-controls">
+            <button class="play-btn" type="button" aria-label="Putar atau jeda lagu">▶</button>
+            <span class="audio-note">Putar / jeda</span>
           </div>
-        </div>
+          <audio preload="none" src="audio/lagu-1.mp3"></audio>
+        </article>
+
+        <!-- LAGU 2 -->
+        <article class="song-card">
+          <div class="album-art">
+            <img src="images/cover-lagu-2.jpg" alt="Cover Lagu 2">
+          </div>
+          <h3>Judul Lagu Kedua</h3>
+          <p class="owner">Nama Pemilik Lagu</p>
+          <div class="audio-controls">
+            <button class="play-btn" type="button" aria-label="Putar atau jeda lagu">▶</button>
+            <span class="audio-note">Putar / jeda</span>
+          </div>
+          <audio preload="none" src="audio/lagu-2.mp3"></audio>
+        </article>
+
+        <!-- LAGU 3 -->
+        <article class="song-card">
+          <div class="album-art">
+            <img src="images/cover-lagu-3.jpg" alt="Cover Lagu 3">
+          </div>
+          <h3>Judul Lagu Ketiga</h3>
+          <p class="owner">Nama Pemilik Lagu</p>
+          <div class="audio-controls">
+            <button class="play-btn" type="button" aria-label="Putar atau jeda lagu">▶</button>
+            <span class="audio-note">Putar / jeda</span>
+          </div>
+          <audio preload="none" src="audio/lagu-3.mp3"></audio>
+        </article>
+
+        <!-- LAGU 4 -->
+        <article class="song-card">
+          <div class="album-art">
+            <img src="images/cover-lagu-4.jpg" alt="Cover Lagu 4">
+          </div>
+          <h3>Judul Lagu Keempat</h3>
+          <p class="owner">Nama Pemilik Lagu</p>
+          <div class="audio-controls">
+            <button class="play-btn" type="button" aria-label="Putar atau jeda lagu">▶</button>
+            <span class="audio-note">Putar / jeda</span>
+          </div>
+          <audio preload="none" src="audio/lagu-4.mp3"></audio>
+        </article>
+
       </div>
-    </section>
+
+      <div class="slider-controls">
+        <button class="round-btn" type="button" aria-label="Geser playlist ke kiri" data-scroll="playlistTrack" data-direction="-1">←</button>
+        <button class="round-btn" type="button" aria-label="Geser playlist ke kanan" data-scroll="playlistTrack" data-direction="1">→</button>
+      </div>
+    </div>
+  </div>
+</section>
+
 
     <!-- 5. FORM KOMENTAR -->
     <section id="komentar">
